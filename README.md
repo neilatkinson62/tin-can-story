@@ -3,7 +3,7 @@
 *December 2026.*
 
 > [!IMPORTANT]
-> This is a personal family project. It is not affiliated with, endorsed by or supported by Tin Can. It is a story, not a how-to: there are no step-by-step instructions, no firmware and nothing about Tin Can's servers here. These phones are **not emergency phones** and cannot call emergency services.
+> This is a personal family project. It is not affiliated with, endorsed by or supported by Tin Can. It is a story, not a how-to: there are no step-by-step instructions, no firmware, and nothing that would help anyone get into Tin Can's service. These phones are **not emergency phones** and cannot call emergency services.
 
 Each section is a short story in plain English, followed by a fold-out **"Under the hood"** box for the technical detail.
 
@@ -15,7 +15,7 @@ My son and his cousin live in different houses in Zimbabwe. Both of them are at 
 
 Tin Can makes exactly the right thing: a chunky, screen-free phone that sits on a shelf, connects over Wi-Fi, and lets a child press a coloured button to call someone their parents have approved. We had two of them.
 
-The catch: the Tin Can service only works in the US, Canada, the UK, Australia and New Zealand. You set the phone up through Tin Can's app and account, and the account sign-up simply doesn't offer anywhere else. Out of the box, in Harare, they were two very nice paperweights.
+The catch: the Tin Can service only works in the US, Canada, the UK, Australia and New Zealand. You set the phone up through Tin Can's app and account, and the account sign-up simply doesn't offer anywhere else. Out of the box, here, they were two very nice paperweights.
 
 So the question was simple. Could we make them work for our family, without Tin Can's service, without breaking anything we couldn't put back, and without turning a children's toy into a security problem?
 
